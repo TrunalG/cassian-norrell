@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="12" fill="#000000" />
+  <!-- Viewfinder corner brackets -->
+  <path d="M12 20V12H20" stroke="#FFFFFF" stroke-width="2" stroke-opacity="0.45" />
+  <path d="M44 12H52V20" stroke="#FFFFFF" stroke-width="2" stroke-opacity="0.45" />
+  <path d="M12 44V52H20" stroke="#FFFFFF" stroke-width="2" stroke-opacity="0.45" />
+  <path d="M44 52H52V44" stroke="#FFFFFF" stroke-width="2" stroke-opacity="0.45" />
+  <!-- Minimalist CN monogram -->
+  <path
+    d="M27.5 23.5C25.9 21.9 23.7 21 21.2 21C16.1 21 12.5 25.1 12.5 32C12.5 38.9 16.1 43 21.2 43C23.7 43 25.9 42.1 27.5 40.5"
+    stroke="#FFFFFF"
+    stroke-width="3.2"
+    stroke-linecap="square"
+  />
+  <path
+    d="M34 43V21L48 43V21"
+    stroke="#FFFFFF"
+    stroke-width="3.2"
+    stroke-linecap="square"
+    stroke-linejoin="miter"
+  />
+  <!-- Recording / lens focal dot -->
+  <circle cx="52" cy="12" r="2.2" fill="#FFFFFF" />
+</svg>
