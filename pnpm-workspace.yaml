@@ -3,3 +3,6 @@ pmOnFail: ignore
 minimumReleaseAgeExclude:
   - '@next/*'
   - next
+  - framer-motion@15.0.1
+  - motion-dom@15.0.1
+  - motion@15.0.1
